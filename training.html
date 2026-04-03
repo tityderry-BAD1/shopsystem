@@ -1,0 +1,19 @@
+let images = [
+  "images/a.jpeg",
+  "images/b.jpeg",
+  "images/c.jpeg",
+  "images/d.jpeg",
+  "images/e.jpeg"
+];
+
+let i = 0;
+
+function slideShow() {
+  i++;
+  if(i >= images.length) {
+    i = 0;
+  }
+  document.getElementById("slideImage").src = images[i];
+}
+
+setInterval(slideShow, 3000);
